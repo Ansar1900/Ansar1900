@@ -60,5 +60,5 @@ I am a detail-oriented Data Analyst and Machine Learning enthusiast with hands-o
 ---
 
 ## 📊 GitHub Stats
-![Ansar's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME_HERE&layout=compact&theme=dark)
+![Ansar's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ansar1900_HERE&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ansar1900_HERE&layout=compact&theme=dark)
